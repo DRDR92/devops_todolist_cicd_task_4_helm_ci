@@ -4,9 +4,9 @@ run-name: ${{ github.actor }} - ${{ github.ref_name}} -${{ github.sha }}
 
 on:
   push:
-    branches: ["anton_fedosov"]
+    branches: ["your_name"]
   pull_request:
-    branches: ["anton_fedosov"]
+    branches: ["your_name"]
   workflow_dispatch:
 
 env:
@@ -65,7 +65,7 @@ jobs:
 
   docker-ci:
     runs-on: ubuntu-latest
-    if: ${{ github.ref_name == 'anton_fedosov' }}
+    if: ${{ github.ref_name == 'your_name' }}
     needs: python-ci
     steps:
 
