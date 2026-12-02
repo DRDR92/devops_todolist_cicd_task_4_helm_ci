@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 env:
-  PythonVersion: 3.8
+  PythonVersion: "3.11"
   DockerImageName: todoapp
 
 jobs:
